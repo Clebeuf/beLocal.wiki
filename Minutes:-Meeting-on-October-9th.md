@@ -1,4 +1,4 @@
-## October 8 Meeting
+## October 9 Meeting
 
 Below is a summary of the topics covered during the meeting today.
 
