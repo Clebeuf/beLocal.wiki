@@ -12,12 +12,12 @@
 
 
 ### **Use Case 2 (Customer):**
-<br>1. Customer opens application
-<br>2. Customer views current trending items
-<br>3. Customer clicks on an item to see more information
-<br>4. Customer clicks on the Markets tab
-<br>5. Customer clicks on Vendors tab
-<br>6. Customer views local vendors
-<br>7. Clicks on vendor name
+1. Customer opens application
+2. Customer views current trending items
+3. Customer clicks on an item to see more information
+4. Customer clicks on the Markets tab
+5. Customer clicks on Vendors tab
+6. Customer views local vendors
+7. Clicks on vendor name
    * Views vendor selling locations
    * Stock Status
