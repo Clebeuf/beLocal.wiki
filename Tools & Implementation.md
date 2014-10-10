@@ -1,5 +1,3 @@
-## **Install Instructions**
-
 ## 1.0 Sublime Text  
 http://www.sublimetext.com    
 
