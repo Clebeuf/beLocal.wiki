@@ -29,6 +29,25 @@ URL:
 JSON/Serializer Fields
 `{id, address, name, start_time, end+time, vendor, email, phone, description}`
 
+## List Seller Locations
+List all the locations for the current user
+Request Types:
+`GET`
+
+URL:
+`vendor/location/list/$`
+
+## Get Location Details and Modify/Delete Locations
+
+Request Types: 
+`PATCH, GET`
+
+URL:
+`vendor/location/<location_id>/`
+
+
+
+
 
 
 
