@@ -17,6 +17,29 @@ Summary below. Link to Trello for more details: [beLocal task board](https://tre
   * Manage Inventory
     * Create/Edit Modal
 
-#### Milestone 2
+#### Milestone 2:
 
-* 
+* Customer
+  * Search
+    * Products
+    * Vendors
+  * Filter
+  * Market View
+  * Liking
+  * Vendor location details (with map)
+  * Commenting
+ 
+* Vendor
+  * Edit Profile
+  * Recurring market (per location)
+  * Social Integration - Twitter feeds
+  * Social Integration - Facebook feeds
+  * Categories/Tagging
+
+* Admin functionality / UI
+
+#### Milestone 3:
+
+* User Testing
+* Help wizard for Vendors
+
