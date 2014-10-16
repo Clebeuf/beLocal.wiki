@@ -1,5 +1,7 @@
 ### Feature List
 
+Summary below. Link to Trello for more details: [beLocal task board](https://trello.com/b/3ivzzaQ3/belocal)
+
 #### Milestone 1:
 
 * Customer
@@ -17,4 +19,4 @@
 
 #### Milestone 2
 
-
+* 
