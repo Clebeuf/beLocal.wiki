@@ -1,5 +1,7 @@
 ### Feature List
 
+#### Milestone 1:
+
 * Customer
   * Trending Tab (default)
   * Vendors Tab
@@ -12,3 +14,7 @@
     * Create/Edit Modal
   * Manage Inventory
     * Create/Edit Modal
+
+#### Milestone 2
+
+
