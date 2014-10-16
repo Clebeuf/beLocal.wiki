@@ -63,7 +63,7 @@ Request Types: `GET`
 
 URL: `markets/`
 
-## View Market of Given ID
+## View Market Info of Given ID
 Request Types:
 `GET`
 
