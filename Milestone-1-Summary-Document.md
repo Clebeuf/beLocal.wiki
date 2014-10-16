@@ -1,6 +1,6 @@
 ### Feature List
 
-Summary below. Link to Trello for more details: [beLocal task board](https://trello.com/b/3ivzzaQ3/belocal)
+Summary below. For more details, visit our Trello dashboard: [beLocal task board](https://trello.com/b/3ivzzaQ3/belocal)
 
 #### Milestone 1:
 
