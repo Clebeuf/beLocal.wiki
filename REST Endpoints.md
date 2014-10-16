@@ -4,80 +4,72 @@ BeLocal utilizes a REST API to interface between the database server and the cli
 ## Adding Vendors
 Request Types: `POST`
 
-URL: `/vendor/add/`
+URL: `vendor/add/`
 
-Serializer Fields
-`{user, company_name, webpage, country_code, phone, extension, adress}`
+JSON/Serializer Fields: `{user, company_name, webpage, country_code, phone, extension, adress}`
 
 ## Modifying, Editing or Deleting Current Vendor
-Request Types: 
-`GET, POST, DELETE`
+Request Types: `GET, POST, DELETE`
 
-URL: 
-`vendor/`
+URL: `vendor/`
 
-JSON/Serializer Fields
-`{user, company_name, webpage, country_code, phone, extension, address}`
+JSON/Serializer Fields: `{user, company_name, webpage, country_code, phone, extension, address}`
 
 ## Adding Seller Locations
-Request Types: 
-`POST`
+Request Types: `POST`
 
-URL: 
-`vendor/location/add/`
+URL: `vendor/location/add/`
 
-JSON/Serializer Fields
-`{id, address, name, start_time, end+time, vendor, email, phone, description}`
+JSON/Serializer Fields: `{id, address, name, start_time, end+time, vendor, email, phone, description}`
 
 ## Get Seller Locations
 List all the locations for the current user
-Request Types:
-`GET`
+Request Types: `GET`
 
-URL:
-`vendor/location/list/$`
+URL: `vendor/location/list/$`
 
 ## Get Location Details and Modify Locations
 
-Request Types: 
-`PATCH, GET`
+Request Types: `PATCH, GET`
 
-URL:
-`vendor/location/<location_id>/`
+URL: `vendor/location/<location_id>/`
 
 ## Add Product
-Request Types:
-`POST`
+Request Types: `POST`
 
 URL: `vendor/products/add/`
 
 JSON/Serializer Fields: `{id, name, description, vendor, photo, stock}`
 
 ## Edit Product
-Request Types:
-`GET, PATCH`
+Request Types: `GET, PATCH`
 
 URL: `vendor/products/<product_id>/`
 
 JSON/Serializer Fields: `{id, name, description, vendor, photo, stock}`
 
 ## Get Current Vendor's Products
-Request Types:
-`GET`
+Request Types:`GET`
+
 URL: `vendor/products/list/`
 
 ## Get Trending Products
-Request Types:
-URL:
+Request Types:`GET`
+
+URL: `products/trending/`
 
 ## Get Markets
-Request Types:
-URL:
+Request Types: `GET`
 
-## View Market
+URL: `markets/`
+
+## View Market of Given ID
 Request Types:
-URL:
+`GET`
+
+URL: `markets/<market_id>`
 
 ## Get Vendors
-Request Types:
+Request Types: `GET`
 
+URL: `vendors/`
