@@ -29,7 +29,7 @@ URL:
 JSON/Serializer Fields
 `{id, address, name, start_time, end+time, vendor, email, phone, description}`
 
-## List Seller Locations
+## Get Seller Locations
 List all the locations for the current user
 Request Types:
 `GET`
@@ -37,7 +37,7 @@ Request Types:
 URL:
 `vendor/location/list/$`
 
-## Get Location Details and Modify/Delete Locations
+## Get Location Details and Modify Locations
 
 Request Types: 
 `PATCH, GET`
@@ -45,9 +45,39 @@ Request Types:
 URL:
 `vendor/location/<location_id>/`
 
+## Add Product
+Request Types:
+`POST`
 
+URL: `vendor/products/add/`
 
+JSON/Serializer Fields: `{id, name, description, vendor, photo, stock}`
 
+## Edit Product
+Request Types:
+`GET, PATCH`
 
+URL: `vendor/products/<product_id>/`
 
+JSON/Serializer Fields: `{id, name, description, vendor, photo, stock}`
+
+## Get Current Vendor's Products
+Request Types:
+`GET`
+URL: `vendor/products/list/`
+
+## Get Trending Products
+Request Types:
+URL:
+
+## Get Markets
+Request Types:
+URL:
+
+## View Market
+Request Types:
+URL:
+
+## Get Vendors
+Request Types:
 
