@@ -1,3 +1,7 @@
+### Project Site
+
+For our source code repo, documents, issues, etc. visit our github page: [beLocal github repo](https://github.com/rpanjwani/beLocal/)
+
 ### Feature List
 
 Summary below. For more details, visit our Trello dashboard: [beLocal task board](https://trello.com/b/3ivzzaQ3/belocal)
