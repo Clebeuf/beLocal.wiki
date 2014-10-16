@@ -3,5 +3,5 @@
 1. Customer Trending Page
 
 * Customer Page
-- Trending Tab (default)
+  * Trending Tab (default)
 
