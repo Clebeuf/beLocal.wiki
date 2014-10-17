@@ -20,13 +20,13 @@ Request Types: `POST`
 
 URL: `vendor/location/add/`
 
-JSON/Serializer Fields: `{id, address, name, start_time, end+time, vendor, email, phone, description}`
+JSON/Serializer Fields: `{id, address, name, start_time, end_time, vendor, email, phone, description}`
 
 ## Get Seller Locations
 List all the locations for the current user
 Request Types: `GET`
 
-URL: `vendor/location/list/$`
+URL: `vendor/location/list/`
 
 ## Get Location Details and Modify Locations
 
