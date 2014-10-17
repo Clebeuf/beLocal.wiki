@@ -1,6 +1,6 @@
 ### Project Site
 
-beLocal is a web application intended for local vendors to connect to the community. It provides customers with a discovery tool where they can see the available inventories and stand locations of local vendors. beLocal provides vendors with a simple inventory interface that allows them to stick to their tight schedule. 
+beLocal is a web application intended for local vendors to connect to the community. It provides customers with a discovery tool where they can see the available inventories and stand locations of local vendors. beLocal provides vendors with a simple inventory interface that allows them to stick to their tight schedule while advertising their produce. 
 
 For our source code repo, documents, issues, etc. visit our github page: [beLocal github repo](https://github.com/rpanjwani/beLocal/)
 
