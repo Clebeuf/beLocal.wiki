@@ -1,12 +1,14 @@
 ### Project Site
 
+beLocal is a web application intended for local vendors to connect to the community. It provides customers with a discovery tool where they can see the available inventories and stand locations of local vendors. beLocal provides vendors with a simple inventory interface that allows them to stick to their tight schedule. 
+
 For our source code repo, documents, issues, etc. visit our github page: [beLocal github repo](https://github.com/rpanjwani/beLocal/)
 
-### Feature List
+For more details, visit our Trello dashboard: [beLocal task board](https://trello.com/b/3ivzzaQ3/belocal)
 
-Summary below. For more details, visit our Trello dashboard: [beLocal task board](https://trello.com/b/3ivzzaQ3/belocal)
+#### Current Progress
 
-#### Milestone 1:
+The following features have been implemented for milestone 1: 
 
 * Customer
   * Trending Tab (default)
@@ -21,7 +23,8 @@ Summary below. For more details, visit our Trello dashboard: [beLocal task board
   * Manage Inventory
     * Create/Edit Modal
 
-#### Milestone 2:
+#### Milestone 2
+We have planned the following set of features to be implemented for milestone 2: 
 
 * Customer
   * Search
@@ -42,8 +45,7 @@ Summary below. For more details, visit our Trello dashboard: [beLocal task board
 
 * Admin functionality / UI
 
-#### Milestone 3:
-
+#### Milestone 3
 * User Testing
 * Help wizard for Vendors
 
