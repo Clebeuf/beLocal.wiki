@@ -1,7 +1,6 @@
 ### **Use Case 1 (Vendor):**
 1. Vendor to click register/login
 2. Vendor logs in with facebook
-3. Vendor walks through setting up profile info
 4. Vendor adds location
 5. Vendor add an item
    * Add image placeholder
