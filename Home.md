@@ -1,6 +1,8 @@
 Startup Programming - beLocal
 =======
-Welcome to the [beLocal](http://belocalvictoria.me) wiki!   
+Welcome to the [beLocal](http://belocalvictoria.me) wiki!
+
+[http://beLocalVictoria.me](http://belocalvictoria.me)
  
 **Group Members:**    
 * Scott Low
