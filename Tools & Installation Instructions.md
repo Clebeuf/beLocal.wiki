@@ -50,6 +50,7 @@ python ./get-pip.py
 `pip install django-debug_toolbar    `    
 `pip install python-social-auth  `
 `pip install git+https://github.com/cpbotha/django-undelete.git`    
+`sudo pip install simplejson`
 
 **Windows: **    
 python -m pip install Django    
@@ -59,7 +60,7 @@ python -m pip install django-filter
 python -m pip install django-cors-headers    
 python -m pip install django-debug_toolbar    
 python -m pip install python-social-auth    
-
+python -m pip install simplejson
 
 ##4.0 MySql   
 http://dev.mysql.com/downloads/mysql/   
@@ -74,34 +75,54 @@ sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclient.
 **Windows: **     
 I had to rename a folder from mysqldb to MySQLdb for the server to work   
 
+##5.0 Haystack/elastic search
+###5.1 Install Haystack
+`sudo pip install django-haystack `
 
-##5.0 Running TIME!   
-###5.1 Run Server   
+###5.2 Install Elastic Search
+
+See install instructions [here](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html)
+
+To install repositories (apt, yum), see [here](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html)
+
+###5.3 Run Elastic Search
+`sudo /etc/init.d/elasticsearch start `
+
+
+###5.4 Rebuilding Elastic Search Index
+
+Everytime we add items, we must rebuild index (for now). Later we can employ other techniques.
+
+`cd src/server   `    
+`python manage.py rebuild_index   `    
+
+##6.0 Running TIME!   
+###6.1 Run Server   
 `cd src/server   `    
 `python manage.py runserver   `    
 
-###5.2 Run Client   
+###6.2 Run Client   
 `cd src/client`   
 `npm install`    
 `bower install`    
 `grunt serve`   
 
-##6.0 Working Backendy   
-###6.1 Useful Links   
+##7.0 Working Backendy   
+###7.1 Useful Links   
 DJANGO https://www.djangoproject.com    
 DJANGO REST http://www.django-rest-framework.org   
-###6.2 Updating Database   
+###7.2 Updating Database   
 Whenever you change models.py you need to run    
 `python manage.py syncdb`   
 In case you are using django 1.7 or later:   
 `python manage.py makemigrations be_local_server`   
 `python manage.py migrate be_local_server`   
  
-##7.0 Working Frontend   
-###7.1 Useful Links   
+##8.0 Working Frontend   
+###8.1 Useful Links   
 CSS/HTML http://getbootstrap.com/css/   
 ANGULAR https://docs.angularjs.org/   
-###7.2 Creating New Angular Views   
+###8.2 Creating New Angular Views   
 Creating View “Client”   
 `yo angular:view client`   
 `yo angluar:controller client`   
