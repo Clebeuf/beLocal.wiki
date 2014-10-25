@@ -83,7 +83,7 @@ I had to rename a folder from mysqldb to MySQLdb for the server to work
 
 See install instructions [here](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html)
 
-To install repositories (apt, yum), see [here](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html)
+Alternatively, to install from repositories (apt, yum), see [here](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html)
 
 ###5.3 Run Elastic Search
 `sudo /etc/init.d/elasticsearch start `
