@@ -49,7 +49,6 @@ python ./get-pip.py
 `pip install django-cors-headers    `    
 `pip install django-debug_toolbar    `    
 `pip install python-social-auth  `
-
 `pip install git+https://github.com/cpbotha/django-undelete.git  `    
 `sudo pip install simplejson  `
 
