@@ -1,26 +1,40 @@
 # Rest Endpoints
 BeLocal utilizes a REST API to interface between the database server and the client. This page contains the REST enpoints available. 
 
-## Adding Vendors
+## Add Vendors
 Request Types: `POST`
 
 URL: `vendor/add/`
 
-JSON/Serializer Fields: `{user, company_name, webpage, country_code, phone, extension, adress}`
+JSON/Serializer Fields: `{user, company_name, webpage, country_code, phone, extension, address, description}`
 
-## Modifying, Editing or Deleting Current Vendor
-Request Types: `GET, POST, DELETE`
+## Get, Edit or Delete Current Vendor
+Request Types: `GET, PATCH, DELETE`
 
 URL: `vendor/`
 
-JSON/Serializer Fields: `{user, company_name, webpage, country_code, phone, extension, address}`
+JSON/Serializer Fields: `{user, company_name, webpage, country_code, phone, extension, photo, address, description, total_likes, is_liked}`
 
-## Adding Seller Locations
+## Get Vendor details
+Request Types: `POST`
+
+URL: `vendor/details/`
+
+JSON/Serializer Fields: `{vendor, locations, markets, products}`
+
+## Add Vendor's photo
+Request Types: `POST`
+
+URL: `vendor/photo/add`
+
+JSON/Serializer Fields: `{image}`
+
+## Add Seller Locations
 Request Types: `POST`
 
 URL: `vendor/location/add/`
 
-JSON/Serializer Fields: `{id, address, name, start_time, end_time, vendor, email, phone, description}`
+JSON/Serializer Fields: `{id, address, name, date, vendor, email, phone, description}`
 
 ## Get Seller Locations
 List all the locations for the current user
@@ -29,10 +43,32 @@ Request Types: `GET`
 URL: `vendor/location/list/`
 
 ## Get Location Details and Modify Locations
-
 Request Types: `PATCH, GET`
 
 URL: `vendor/location/<location_id>/`
+
+JSON/Serializer Fields: `{id, address, name, date, vendor, email, phone, description}`
+
+## Delete Vendor Locations
+Request Types: `POST`
+
+URL: `vendor/location/delete/`
+
+JSON/Serializer Fields: `{action}`
+
+## View Vendor's market locations
+Request Types: `GET`
+
+URL: `vendor/markets/list/`
+
+JSON/Serializer Fields: `{vendors, address, name, description}`
+
+## View Available Vendor's market locations
+Request Types: `GET`
+
+URL: `vendor/markets/available/`
+
+JSON/Serializer Fields: `{vendors, address, name, description}`
 
 ## Add Product
 Request Types: `POST`
