@@ -13,11 +13,22 @@ When a person sign-in as a farmer or foodmaker, they will see the Vendor page. T
 ### Update Vendor Profile
 To update the profile, click on 'Edit Profile' button. Add a profile image and fill in the details. Then click on 'Save Changes'.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FRVJTQjBTTF85Z2c)
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FcmRNb2Z4djdkUWc)
+
 ### Post to Social Media
 To post on Facebook and Twitter, click on 'Post on Social Media'. Sign-in to Facebook and Twitter to make a post.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FYmdtSzBqZlpmaXc)
+
 ### Selling Locations
 To add selling locations, click on 'Add New Location'. You can join Markets or you can add a custom locations. You can make custom locations as recurring events by selecting 'Recurring Events'. 
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FSWlNdzJQamV5bkk)
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FaTF1X1ZuaEt6RkU)
+
 Use the 'Edit' button to edit existing locations. 
 Use the 'Bin' button to delete locations.
 
@@ -59,6 +70,8 @@ To know more about a farmer or foodmaker, click on their name or image. This wil
 ###  Browse Local Markets
 To browse local markets, click on 'Local Markets'. This will show local markets and their locations on the map. Hover over a market card to find their location on the map (shown as jumping pin). To view market details, click on the image of the market. You can also like a market. 
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FTTJVaDlKZno5Z2s)
+
 ### Search
 The search bar at the top can be used to search products, vendors or markets.
 
@@ -71,3 +84,5 @@ If you wish to signup as customer, please click on 'Register' and select 'As a F
 
 If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
 If you don't have a Facebook account or you are don't want to signup with Facebook then you can signup without Facebook by filling the signup form.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FTzBWckhSSzM3d3c)
