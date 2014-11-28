@@ -24,7 +24,7 @@ Use the 'Bin' button to delete locations.
 ### Products
 Click on 'Add New Item' to add products in your inventory. Upload the product image and fill in product details. You can select multiple tags for the product. Click on 'Add Item' when you are done.
 
-![](https://drive.google.com/file/d/0B8fAcTjfL47FajRFTDdlQzRyUGc)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FajRFTDdlQzRyUGc)
 
 You can set products 'In Stock' or 'Out of Stock' by clicking on the radio button. Products can be edited or removed by clicking on the 'Edit' or 'Bin' button respectively.
 
@@ -43,7 +43,7 @@ The web browser may ask your permission to share your location. By sharing your 
 ###  Product Details
 Clicking on a product will show the product details. Click on the 'Close' button when you are done viewing the product details. You can also like a product. 
 
-![](https://drive.google.com/file/d/0B8fAcTjfL47FMF9MMEttSmx3N28)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FMF9MMEttSmx3N28)
 
 ###  Products Filtering
 Products can be filtered by category and tags. You can select one category and one or more tags to filter the products.
@@ -67,7 +67,7 @@ The search bar at the top can be used to search products, vendors or markets.
 ###  Signup and Sign-in
 If you wish to signup as customer, please click on 'Register' and select 'As a Foodie'. This will take you to the Signup page.      
 
-![](https://drive.google.com/file/d/0B8fAcTjfL47Fc1VlYzcySDNlV0k)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47Fc1VlYzcySDNlV0k)
 
 If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
 If you don't have a Facebook account or you are don't want to signup with Facebook then you can signup without Facebook by filling the signup form.
