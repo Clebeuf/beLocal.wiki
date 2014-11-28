@@ -36,7 +36,7 @@ To browse local markets, click on 'Local Markets'. This will show local markets 
 ### Search
 The search bar at the top can be used to search products, vendors or markets.
 
-![](https://drive.google.com/file/d/0B8fAcTjfL47FWUNQeUxLM1BNNUU/view?usp=sharing)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FWUNQeUxLM1BNNUU/)
 
 ###  Signup and Sign-in
 If you wish to signup as customer, please click on 'Register' and select 'As a Foodie'. This will take you to the Signup page.      
