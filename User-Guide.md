@@ -14,6 +14,8 @@ Customers can browse the website without creating an account. To start browsing,
 The main page of website shows all products that are currently being sold by local farmers and foodmakers.       
 The web browser may ask your permission to share your location. By sharing your location, you can browse products ordered by proximity from your current location. If you don't want to share your location then select 'No'.
 
+![](https://drive.google.com/file/d/0B8fAcTjfL47FR3l6WGFTd1J5Ulk/view?usp=sharing)
+
 ###  Product Details
 Clicking on a product will show the product details. Click on the 'Close' button when you are done viewing the product details. You can also like a product. 
 
