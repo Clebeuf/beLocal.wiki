@@ -35,8 +35,6 @@ Use the 'Bin' button to delete locations.
 ### Products
 Click on 'Add New Item' to add products in your inventory. Upload the product image and fill in product details. You can select multiple tags for the product. Click on 'Add Item' when you are done.
 
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FajRFTDdlQzRyUGc)
-
 You can set products 'In Stock' or 'Out of Stock' by clicking on the radio button. Products can be edited or removed by clicking on the 'Edit' or 'Bin' button respectively.
 
 ## Guide for Customers
@@ -59,16 +57,30 @@ Clicking on a product will show the product details. Click on the 'Close' button
 ###  Products Filtering
 Products can be filtered by category and tags. You can select one category and one or more tags to filter the products.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FbURZOFR5R3FHdkk)
+
 ###  Browse Farmers and Foodmakers
 To browse farmers and foodmakers, click on 'Farmers and Foodmakers'. 
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FQU44Wm9nVUdfd0U)
 
 Hover over a farmer or foodmaker to identify their locations on the map.
 To view details of a product of a farmer or foodmaker, click on the image of the product.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FbTdjanRXc3RpQnc)
+
 To know more about a farmer or foodmaker, click on their name or image. This will show a farmer's or foodmaker's profile and detailed information about their selling locations and products. You can also like a farmer or foodmaker.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FMEF4SXBENkJPbDA)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FN3phbmF0bDdWQnc)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FR3k5ZXFacmQ4Tm8)
+
 ###  Browse Local Markets
-To browse local markets, click on 'Local Markets'. This will show local markets and their locations on the map. Hover over a market card to find their location on the map (shown as jumping pin). To view market details, click on the image of the market. You can also like a market. 
+To browse local markets, click on 'Local Markets'. This will show local markets and their locations on the map. Hover over a market card to find their location on the map (shown as jumping pin). 
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FTGRhY0pkWXoyZ2c)
+
+To view market details, click on the image of the market. You can also like a market. 
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FTTJVaDlKZno5Z2s)
 
