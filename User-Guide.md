@@ -33,6 +33,11 @@ To know more about a farmer or foodmaker, click on their name or image. This wil
 ###  Browse Local Markets
 To browse local markets, click on 'Local Markets'. This will show local markets and their locations on the map. Hover over a market card to find their location on the map (shown as jumping pin). To view market details, click on the image of the market. You can also like a market. 
 
+### Search
+The search bar at the top can be used to search products, vendors or markets.
+
+![](https://drive.google.com/file/d/0B8fAcTjfL47FWUNQeUxLM1BNNUU/view?usp=sharing)
+
 ###  Signup and Sign-in
 If you wish to signup as customer, please click on 'Register' and select 'As a Foodie'. This will take you to the Signup page.      
 If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
