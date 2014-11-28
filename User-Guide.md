@@ -19,6 +19,10 @@ If you don't have a Facebook account or you are don't want to signup with Facebo
 ### Vendor Page
 When a person sign-in as a farmer or foodmaker, they will see the Vendor page. The vendor page shows vendor details, selling locations and products. This page will also help vendors to add, edit or remove selling locations and products.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FMEpJcVc0YXpzanc)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FWWdFaW5Kc1hIT3c)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FOXRsZjhUZVRxTVU)
+
 ### Update Vendor Profile
 To update the profile, click on 'Edit Profile' button. Add a profile image and fill in the details. Then click on 'Save Changes'.
 
