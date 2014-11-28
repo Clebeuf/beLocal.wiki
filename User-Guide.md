@@ -61,5 +61,8 @@ The search bar at the top can be used to search products, vendors or markets.
 
 ###  Signup and Sign-in
 If you wish to signup as customer, please click on 'Register' and select 'As a Foodie'. This will take you to the Signup page.      
+
+![](https://drive.google.com/file/d/0B8fAcTjfL47Fc1VlYzcySDNlV0k/view?usp=sharing)
+
 If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
 If you don't have a Facebook account or you are don't want to signup with Facebook then you can signup without Facebook by filling the signup form.
