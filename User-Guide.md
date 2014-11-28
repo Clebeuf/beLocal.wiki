@@ -54,7 +54,10 @@ Use the 'Bin' button to delete locations. If you accidentally delete a location,
 ### Products
 Click on 'Add New Item' to add products in your inventory. Upload the product image and fill in product details. You can select multiple tags for the product. Click on 'Add Item' when you are done.
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FdFJsR1ZXbnJWb2c)
+
 You can set products 'In Stock' or 'Out of Stock' by clicking on the radio button. Products can be edited or removed by clicking on the 'Edit' or 'Bin' button respectively.
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FUTYydTVxeEJqRGc)
 
 ## Guide for Customers
 A customer is any person who is interested in local produces, local farmers and foodmakers or local markets.
