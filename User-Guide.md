@@ -31,7 +31,12 @@ You can make custom locations as recurring events by selecting 'Recurring Events
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FaTF1X1ZuaEt6RkU)
 
 Use the 'Edit' button to edit existing locations. 
-Use the 'Bin' button to delete locations.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FR05FOGlrckJiYXc)
+
+Use the 'Bin' button to delete locations. If you accidentally delete a location, Click on 'Undo' to retrieve the deleted location.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FcFdIaGRCM3lmaWM)
 
 ### Products
 Click on 'Add New Item' to add products in your inventory. Upload the product image and fill in product details. You can select multiple tags for the product. Click on 'Add Item' when you are done.
