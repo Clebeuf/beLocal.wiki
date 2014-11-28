@@ -1,11 +1,17 @@
 # User Guide
 
+![](https://drive.google.com/uc?id=B8fAcTjfL47FMUN3dHo0V1owMXc)
+
 ## Guide for Vendors
 
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FWXBzTHIya0Vwa3M)
+
 ###  Signup and Sign-in
-If you wish to signup as customer, please click on 'Register' and select 'As a Foodie'. This will take you to the Signup page.      
+If you wish to signup as customer, please click on 'Register' and select 'As a Farmer or Foodmaker'. This will take you to the Signup page.      
 If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
 If you don't have a Facebook account or you are don't want to signup with Facebook, you can also signup without Facebook by filling the signup form.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FeGNEVl9IaklWVW8)
 
 ### Vendor Page
 When a person sign-in as a farmer or foodmaker, they will see the Vendor page. The vendor page shows vendor details, selling locations and products. This page will also help vendors to add, edit or remove selling locations and products.
@@ -46,8 +52,12 @@ You can set products 'In Stock' or 'Out of Stock' by clicking on the radio butto
 ## Guide for Customers
 A customer is any person who is interested in local produces, local farmers and foodmakers or local markets.
 
+![](https://drive.google.com/uc?id=B8fAcTjfL47FMUN3dHo0V1owMXc)
+
 ### Getting Started
 Customers can browse the website without creating an account. To start browsing, simply click on 'Get Started' button on the welcome page.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FM2pPUHdUOFY3MlE)
 
 ###  Browse Products
 The main page of website shows all products that are currently being sold by local farmers and foodmakers.       
@@ -103,4 +113,4 @@ If you wish to signup as customer, please click on 'Register' and select 'As a F
 If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
 If you don't have a Facebook account or you are don't want to signup with Facebook then you can signup without Facebook by filling the signup form.
 
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FTzBWckhSSzM3d3c)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FLTZMcUVmbXRMMGs)
