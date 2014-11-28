@@ -23,10 +23,11 @@ To post on Facebook and Twitter, click on 'Post on Social Media'. Sign-in to Fac
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FYmdtSzBqZlpmaXc)
 
 ### Selling Locations
-To add selling locations, click on 'Add New Location'. You can join Markets or you can add a custom locations. You can make custom locations as recurring events by selecting 'Recurring Events'. 
+To add selling locations, click on 'Add New Location'. You can join Markets or you can add a custom locations.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FSWlNdzJQamV5bkk)
 
+You can make custom locations as recurring events by selecting 'Recurring Events'. 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FaTF1X1ZuaEt6RkU)
 
 Use the 'Edit' button to edit existing locations. 
