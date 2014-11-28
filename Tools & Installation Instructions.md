@@ -51,6 +51,13 @@ python ./get-pip.py
 `pip install python-social-auth  `
 `pip install git+https://github.com/cpbotha/django-undelete.git  `    
 `sudo pip install simplejson  `
+`pip install django-taggit`
+`pip install django-secretballot`
+`pip install celery`
+`pip install django-celery`
+`pip install django-softdelete`
+`pip install geopy`
+`pip install Pillow`
 
 **Windows: **    
 python -m pip install Django    
@@ -61,6 +68,13 @@ python -m pip install django-cors-headers
 python -m pip install django-debug_toolbar    
 python -m pip install python-social-auth    
 python -m pip install simplejson
+python -m pip install django-taggit
+python -m pip install django-secretballot
+python -m pip install celery
+python -m pip install django-celery
+python -m pip install django-softdelete
+python -m pip install geopy
+python -m pip install Pillow
 
 ##4.0 MySql   
 http://dev.mysql.com/downloads/mysql/   
