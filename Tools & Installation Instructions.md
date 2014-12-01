@@ -155,17 +155,11 @@ Creating View “Client”
 If you lack JPEG decoder (a symptom is image scaling and cropping not working) try:
 
 (On Mac)  
+`pip uninstall Pillow` 
+`brew install libjpeg` 
+`pip install Pillow` 
 
-`pip uninstall Pillow`
-
-`brew install libjpeg`
-
-`pip install Pillow`
-
-(On Linux)
-
-`pip uninstall Pillow`
-
-`apt-get install libjpeg`
-
-`pip install Pillow`
+(On Linux)  
+`pip uninstall Pillow` 
+`apt-get install libjpeg` 
+`pip install Pillow` 
