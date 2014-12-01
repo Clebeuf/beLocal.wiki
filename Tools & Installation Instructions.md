@@ -151,8 +151,9 @@ Creating View “Client”
 7. Your account should now be displayed in the Vendor tab and all products you create should show up in the Trending tab.
 8. To disable your vendor account, run `v.is_active = False` followed by `v.save()`
 
-### In case of Issues
-If you lack JPEG decoder (a symptom is image scaling and cropping not working) try:
+##In case of Issues
+###If you lack JPEG decoder  
+A symptom of this is image scalling and cropping not working. Please try:
 
 (On Mac)  
 `pip uninstall Pillow` 
