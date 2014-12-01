@@ -153,7 +153,7 @@ Creating View “Client”
 
 ##In case of Issues
 ###If you lack JPEG decoder  
-A symptom of this is image scalling and cropping not working. Please try:
+A symptom of this is image scaling and cropping not working. Please try:
 
 (On Mac)  
 `pip uninstall Pillow` 
