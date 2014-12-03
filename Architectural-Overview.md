@@ -1,4 +1,26 @@
-## beLocal Server Stack
+## beLocal Client
+
+The following section describes beLocal's client side architecture.
+
+## Client Side Architecture
+
+The following diagram is a high level overview of beLocal's client side architecture.
+
+![beLocal Client Configuration](https://www.lucidchart.com/publicSegments/view/547f8e58-28a4-4643-8d69-44d40a00c8c9/image.png)
+
+Since beLocal Victoria was implemented using the AngularJS, its design heavily follows the [MVC software design pattern](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). The model component is represented by StateService.js. This AngularJS service is responsible for making the majority of the REST calls to the server. Any data received (such as user profile information, market lists, vendor lists, etc.) is then stored locally in the service for use by other views/controllers. 
+
+There are several views used throughout beLocal. Each of these is contained in a standalone HTML file. Angular-UI-Router is then used to serve the correct view depending on the value in a browser's address bar. Each view also has its own controller, a JavaScript file with an isolated scope from the rest of the site that contains all business logic for that specific view. Furthermore, in AngularJS, controllers act as a sort of per-view model. Any variables defined on the `$scope` object of a particular controller can be accessed in that controller's view using AngularJS's injection notation `{}`. For beLocal, each controller typically accesses the information it needs from StateService and stores it in a variable defined on its `$scope`. Views then bind to this information using the aforementioned process. 
+
+A second service used heavily in beLocal is AuthService, which is responsible for performing all registration and authentication related actions in beLocal. This service is heavily used in the routing logic of beLocal to ensure that certain views are restricted to only authenticated users. It also sets various cookies related to user authentication and login, and makes calls to OAuth.io for login using Facebook.
+
+Finally, several AngularJS directives are also used in beLocal to modularize reused functionality across the application. Directives typically consist of an HTML template file that is injected into a view on page load. They also have their own JavaScript controller files which encapsulate their business logic. One example of this is the be-local-map directive, which is responsible for displaying maps and pins across the application. Another example is the nav-bar directive, which is injected at the top of every page.
+
+On the whole, the architecture used on the client side of beLocal works extremely well, as it allows for ease of extensibility and scalability.
+
+## beLocal Server
+
+The following section describes beLocal's server side architecture.
 
 ### Current Server Configuration
 
