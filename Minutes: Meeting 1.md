@@ -36,7 +36,7 @@ This may be something we consider adding in the future, but it is important to k
 After our UI brainstorming session yesterday, images were uploaded to Trello and existing cards were broken down to reflect the new UI views we decided were necessary. Work was also assigned with Riz working on Vendor cards on the main page; Sam working on learning front end technologies; Jyoti working on customer browsing UI; and Carly and Scott working on seller details UI. 
 
 <br>
-##Milestone Progress
+###Milestone Progress
 
 ### **Use Case 1 (Vendor):**
 1. Vendor to click register/login (complete)    
