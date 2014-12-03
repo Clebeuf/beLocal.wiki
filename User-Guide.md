@@ -35,6 +35,8 @@ When you sign in as a Vendor, you get redirected to the **Vendor Profile** page.
 
 When you sign in as a Vendor for the first time, you get prompted to go through a tutorial which takes you through the basic features of the Vendor Profile Page. You may access the tutorial any time by clicking **My Account** and then selecting **Vendor Tutorial**. 
 
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_MTFkTXk5NXJLN00)
+
 #### Create a New Location
 
 You can use this option to display which market locations you will be selling at. For example, let us assume that you will be selling at the Victoria Public Market and you want to display this information on beLocal. Go through the following steps:
