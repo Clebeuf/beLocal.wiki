@@ -11,20 +11,6 @@ URL: `markets/`
 Response format:
 ```json{
    "id":53,
-   "vendors":[  
-      {  
-         "id":5,
-         "company_name":"BeLocal Test User",
-         "webpage":"http://beLocalVictoria.me",
-         "country_code":null,
-         "phone":"(250) 000 - 0000",
-         "extension":null,
-         "photo":{  
-            "id":8,
-            "image_url":"http://belocalvictoria.me:80/static/media/vendors/Screen_Shot_2014-11-20_at_10.44.05_AM.png"
-         }
-      }
-   ],
    "address":{  
       "id":55,
       "addr_line1":"1701 Douglas Street",
