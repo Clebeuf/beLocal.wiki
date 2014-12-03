@@ -20,7 +20,7 @@ Once you click on **Register as a Farmer or Foodmaker**, you will be directed to
    
 Sign up form lets you sign up quickly and easily with your Facebook account. Simply click **Signup with Facebook** to sign up with your Facebook account. If you don't have a Facebook account or prefer not to sign up using your Facebook account, you can simply fill out the sign up form and click **Signup as a Farmer**.
 
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FeGNEVl9IaklWVW8)
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_elo4VFpQRXJFVlk)
 
 ###Sign In
 Once you have an account created with beLocal, you can sign in anytime by clicking on **Login** button in the top right corner of the site. If you originally signed up using your Facebook account, click **Login with Facebook** to sign in. Otherwise, enter your username and password to sign in with the account you created with beLocal.
