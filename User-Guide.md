@@ -2,17 +2,23 @@
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMUN3dHo0V1owMXc)
 
+BeLocal caters to two types of users: **Vendors** and **Foodies**. Vendors are the local foodmakers and farmers who want to connect with consumers at local markets. Foodies are the consumers who want to explore local produce, food, and markets. Throughout this guide, we will use the terms Vendors and Foodies to distinguish between the types of users mentioned above.
+
 ## Guide for Vendors
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWXBzTHIya0Vwa3M)
 
 ###  Signup and Sign-in
-If you wish to signup as customer, please click on 'Register' and select 'As a Farmer or Foodmaker'. This will take you to the Signup page.   
+
+When you first arrive to the beLocal site, you will be greeted by a welcome screen and be presented with some options. In order to register as a Vendor at this point, you can click on **For Farmers or Foodmakers**. 
+
+If you wish to explore the site, you can click on **Start Browsing Now** and then register any time from the registration menu on the top right by clicking on **Register** and then selecting **As a Farmer or Foodmaker**. 
+
+Once you click on **Register as a Farmer or Foodmaker**, you will be directed to the signup page.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FUmdBa3FKdWZMTzA)
    
-If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
-If you don't have a Facebook account or you are don't want to signup with Facebook, you can also signup without Facebook by filling the signup form.
+Sign up page lets you sign up quickly and easily with your Facebook account. Simply click **Signup with Facebook** for If you don't have a Facebook account or prefer not to signup using your Facebook account, you can simply fill out the signup form and click "Signup as a Facebook."
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FeGNEVl9IaklWVW8)
 
@@ -62,7 +68,7 @@ You can set products 'In Stock' or 'Out of Stock' by clicking on the radio butto
 ## Guide for Customers
 A customer is any person who is interested in local produces, local farmers and foodmakers or local markets.
 
-![](https://drive.google.com/uc?id=B8fAcTjfL47FMUN3dHo0V1owMXc)
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FMUN3dHo0V1owMXc)
 
 ### Getting Started
 Customers can browse the website without creating an account. To start browsing, simply click on 'Get Started' button on the welcome page.
