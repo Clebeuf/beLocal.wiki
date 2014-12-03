@@ -5,7 +5,6 @@ The following section describes beLocal's client side architecture.
 ## Client Side Architecture
 
 The following diagram is a high level overview of beLocal's client side architecture.
-
 ![beLocal Client Configuration](https://www.lucidchart.com/publicSegments/view/547f8e58-28a4-4643-8d69-44d40a00c8c9/image.png)
 
 Since beLocal Victoria was implemented using the AngularJS, its design heavily follows the [MVC software design pattern](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). The model component is represented by StateService.js. This AngularJS service is responsible for making the majority of the REST calls to the server. Any data received (such as user profile information, market lists, vendor lists, etc.) is then stored locally in the service for use by other views/controllers. 
