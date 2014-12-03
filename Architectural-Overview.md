@@ -23,10 +23,8 @@ The following section describes beLocal's server side architecture.
 
 ### Current Server Configuration
 
-beLocal is currently running through AWS.  
-NGINX is the web server of choice due to its versatility and freshness over Apache.  
-Django REST API is used to interface with our MySQL database.
-For serving Python (Django is written in Python) we utilize Gunicorn, recommended in the Django documentation.
+beLocal is currently running with Amazon Web Services (AWS). We are also using NGINX as our web server due to its superior versatility and efficiency over Apache.  
+We decided to use Django REST API to interface with our MySQL database to easily allow for us to expand to a native application at a future date. For serving Python (Django is written in Python) we utilize Gunicorn, recommended in the Django documentation.
 
 
 The following diagram represents the current configuration of the modules installed in our AWS ec2 Ubuntu server.
