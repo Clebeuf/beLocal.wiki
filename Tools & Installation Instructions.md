@@ -141,18 +141,8 @@ Creating View “Client”
 `yo angular:view client`   
 `yo angluar:controller client`
 
-##9.0 Creating Vendors (with workflow-refactor)
-1. Sign up as a vendor from the welcome screen
-2. From the server directory, run `python manage.py shell`
-3. Run `from be_local_server.models import Vendor`
-4. Run `v = Vendor.objects.get(pk=1)` (Assuming you only have one Vendor object in your database. If there is more than one, enter `pk=id` where id is the id of your Vendor.
-5. Run `v.is_active = True` to activate your Vendor account.
-6. Run `v.save()` to save your Vendor account.
-7. Your account should now be displayed in the Vendor tab and all products you create should show up in the Trending tab.
-8. To disable your vendor account, run `v.is_active = False` followed by `v.save()`
-
-##10.0 In case of Issues
-###10.1 If you lack JPEG decoder  
+##9.0 In case of Issues
+###9.1 If you lack JPEG decoder  
 A symptom of this is image scaling and cropping not working. Please try:
 
 (On Mac)  
