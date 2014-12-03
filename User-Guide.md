@@ -8,9 +8,9 @@ BeLocal caters to two types of users: **Vendors** and **Foodies**. Vendors are t
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWXBzTHIya0Vwa3M)
 
-###  Signup and Sign-in
+###  Signup
 
-When you first arrive to the beLocal site, you will be greeted by a welcome screen and be presented with some options. In order to register as a Vendor at this point, you can click on **For Farmers or Foodmakers**. 
+When you first arrive to the beLocal site, you will be greeted by a welcome screen and be presented with options on how to proceed. In order to register as a Vendor at this point, you can click on **For Farmers or Foodmakers**. 
 
 If you wish to explore the site, you can click on **Start Browsing Now** and then register any time from the registration menu on the top right by clicking on **Register** and then selecting **As a Farmer or Foodmaker**. 
 
@@ -18,12 +18,18 @@ Once you click on **Register as a Farmer or Foodmaker**, you will be directed to
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FUmdBa3FKdWZMTzA)
    
-Sign up page lets you sign up quickly and easily with your Facebook account. Simply click **Signup with Facebook** for If you don't have a Facebook account or prefer not to signup using your Facebook account, you can simply fill out the signup form and click "Signup as a Facebook."
+Sign up form lets you sign up quickly and easily with your Facebook account. Simply click **Signup with Facebook** to sign up with your Facebook account. If you don't have a Facebook account or prefer not to sign up using your Facebook account, you can simply fill out the sign up form and click **Signup as a Farmer**.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FeGNEVl9IaklWVW8)
 
-### Vendor Page
-When a person sign-in as a farmer or foodmaker, they will see the Vendor page. The vendor page shows vendor details, selling locations and products. This page will also help vendors to add, edit or remove selling locations and products.
+###Sign In
+Once you have an account created with beLocal, you can sign in anytime by clicking on **Login** button in the top right corner of the site. If you originally signed up using your Facebook account, click **Login with Facebook** to sign in. Otherwise, enter your username and password to sign in with the account you created with beLocal.
+
+### Vendor Profile
+
+Vendor Profile page lets you create or modify your inventory, locations, schedules, contact information. It also lets you post to your social media accounts.
+
+When you sign in as a Vendor, you get redirected to the **Vendor Profile** page. You can also access this page by clicking **My Account** in the top right corner and selecting **My Profile**.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMEpJcVc0YXpzanc)
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWWdFaW5Kc1hIT3c)
