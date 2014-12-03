@@ -151,8 +151,8 @@ Creating View “Client”
 7. Your account should now be displayed in the Vendor tab and all products you create should show up in the Trending tab.
 8. To disable your vendor account, run `v.is_active = False` followed by `v.save()`
 
-##In case of Issues
-###If you lack JPEG decoder  
+##10.0 In case of Issues
+###10.1 If you lack JPEG decoder  
 A symptom of this is image scaling and cropping not working. Please try:
 
 (On Mac)  
