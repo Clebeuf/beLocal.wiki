@@ -8,13 +8,13 @@ BeLocal caters to two types of users: **Vendors** and **Foodies**. Vendors are t
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWXBzTHIya0Vwa3M)
 
-###  Signup
+###  Sign up
 
 When you first arrive to the beLocal site, you will be greeted by a welcome screen and be presented with options on how to proceed. In order to register as a Vendor at this point, you can click on **For Farmers or Foodmakers**. 
 
 If you wish to explore the site, you can click on **Start Browsing Now** and then register any time from the registration menu on the top right by clicking on **Register** and then selecting **As a Farmer or Foodmaker**. 
 
-Once you click on **Register as a Farmer or Foodmaker**, you will be directed to the signup page.
+Once you click on **Register as a Farmer or Foodmaker**, you will be directed to the sign up page.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FUmdBa3FKdWZMTzA)
    
@@ -25,17 +25,44 @@ Sign up form lets you sign up quickly and easily with your Facebook account. Sim
 ###Sign In
 Once you have an account created with beLocal, you can sign in anytime by clicking on **Login** button in the top right corner of the site. If you originally signed up using your Facebook account, click **Login with Facebook** to sign in. Otherwise, enter your username and password to sign in with the account you created with beLocal.
 
-### Vendor Profile
+### Vendor Profile Page
 
 Vendor Profile page lets you create or modify your inventory, locations, schedules, contact information. It also lets you post to your social media accounts.
 
 When you sign in as a Vendor, you get redirected to the **Vendor Profile** page. You can also access this page by clicking **My Account** in the top right corner and selecting **My Profile**.
 
+#### Vendor Tutorial
+
+When you sign in as a Vendor for the first time, you get prompted to go through a tutorial which takes you through the basic features of the Vendor Profile Page. You may access the tutorial any time by clicking **My Account** and then selecting **Vendor Tutorial**. 
+
+#### Create a New Location
+
+You can use this option to display which market locations you will be selling at. For example, let us assume that you will be selling at the Victoria Public Market and you want to display this information on beLocal. Go through the following steps:
+
+1. Click on **Create New Location** under **Market Locations** section. You will be presented with "Add New Location Dialog".
+
+2. Click on **Join Existing Market** tab if not already selected.
+
+3. From the drop-down, select **Victoria Public Market**. This will show you all the details of the market including location and timings.
+
+4. Click **Join Market** to continue.
+
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_bXlsamdTSERCV1E)
+
+Once you have gone through this process, Foodies will be able to see the Victoria Public Market location and its details under your profile. In addition, they will be able to see that you are one of the Vendors selling at the Victoria Public Market when they view the market info.
+
+#### Leaving a Location
+
+You can leave a location by clicking the thrash icon in the top right corner of the location card.
+
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_UVZ5LVR4dzJuYkU)
+
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_MTFkTXk5NXJLN00)
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMEpJcVc0YXpzanc)
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWWdFaW5Kc1hIT3c)
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FOXRsZjhUZVRxTVU)
 
-### Update Vendor Profile
+#### Update Vendor Profile
 To update the profile, click on 'Edit Profile' button. Add a profile image and fill in the details. Then click on 'Save Changes'.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FRVJTQjBTTF85Z2c)
