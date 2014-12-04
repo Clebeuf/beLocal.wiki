@@ -16,6 +16,10 @@ This section of the wiki outlines the major features implemented for foodies in 
 
 5. **Vendor Details Page** - The vendor details page shows extended information on a specific vendor, including a map (added for M3 after listening to user feedback) of their selling locations (both market and custom locations) and a list of their products.
 
+6. **Search** - Besides supporting the ability to quickly browse beLocal for products, vendors and markets, we also wanted to give users the ability to search the site easily. As a result, we have implemented an extensive search functionality to allow users to quickly find specific items, farmers and markets on the application.
+
+7. **Market Details Page** - The Market Details page, in conjunction with the explore Markets tab, provide functionality that we believe will keep foodies coming back to beLocal even in the off season. Besides giving foodies and farmers the latest information on which markets are running currently, the Market Details page digitizes the local market experience, allowing users to quickly browse vendors and products who will be at markets before actually going. 
+
 ##  Farmer Features
 
 This section of the wiki outlines the major features implemented for farmers and foodmakers in beLocal. A brief description of each has been included. Please note that features that apply to both foodies and farmers have already been listed in the foodie section above.
