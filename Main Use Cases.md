@@ -1,4 +1,24 @@
-### **Use Case 1 (Vendor):**
+##Use Cases for Foodies
+
+###Use Case 1: Browsing without an Account
+1. Foodie finds out about beLocal & navigates to http://belocalvictoria.me
+2. Foodie arrives on the splash page and click the "Start Browsing Now" button
+3. Foodie is redirected to the "In Season" tab on the main page
+3. Foodie browses the product & clicks on a product that catches their attention
+4. A modal pops up displaying the information related to the product
+5. Foodie closes the modal and clicks on the "Markets" tab
+6. Foodie clicks on a market that they notice is open today & is taken to the markets profile page
+5. Foodie clicks on Vendors tab
+6. Foodie browses the local vendors
+7. Foodie clicks on a local vendor that they notice has a selling location close to their home
+   * Foodie views more of the vendor's selling locations
+   * Foodie checks to see what products the vendor is selling
+
+
+### Use Case 2: Signing up For an Account
+
+### Use Case 3: Liking
+
 1. Vendor to click register/login
 2. Vendor logs in with facebook
 4. Vendor adds location
@@ -8,15 +28,3 @@
    * Add description
    * Vendor updates 
    * Update stock for item
-
-
-### **Use Case 2 (Customer):**
-1. Customer opens application
-2. Customer views current trending items
-3. Customer clicks on an item to see more information
-4. Customer clicks on the Markets tab
-5. Customer clicks on Vendors tab
-6. Customer views local vendors
-7. Clicks on vendor name
-   * Views vendor selling locations
-   * Stock Status
