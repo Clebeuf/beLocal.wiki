@@ -35,4 +35,6 @@ The following is the Entity-Relation Diagram for beLocal.
 
 ![beLocal ER Diagram](http://drive.google.com/uc?id=0B5qWf9vc8yiRUnplbFhFbjFLX3c)
 
-All foodies registering on beLocal have a 
+All foodies registering on beLocal have a User object associated with them, while all farmers/foodmakers will have both a User and Vendor object. The is_active flag on Vendors is used to control whether or not a vendor's selling locations/products appear on the application, while the is_active flag on Users can be used to completely deactivate any type of user account.
+
+It is also important to note that Tags are implemented using [django-taggit](https://github.com/alex/django-taggit), which generates several models under the hood for use in tagging. For convenience, these generated models have been omitted from the ER diagram.
