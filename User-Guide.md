@@ -108,50 +108,60 @@ To post on Facebook and Twitter, click on 'Post on Social Media'. Currently, beL
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FYmdtSzBqZlpmaXc)
 
-## Guide for Customers
-A customer is any person who is interested in local produces, local farmers and foodmakers or local markets.
+## Guide for Foodies
+A **foodie** is any person who is interested in locally produced items, local farmers and foodmakers, or local markets.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMUN3dHo0V1owMXc)
 
 ### Getting Started
-Customers can browse the website without creating an account. To start browsing, simply click on 'Get Started' button on the welcome page.
+Foodies can browse the website without creating an account. To start browsing, simply click on 'Start Browsing Now' button on the welcome page.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FM2pPUHdUOFY3MlE)
 
+###  Signup and Sign-in
+
+If you wish to sign up as customer (enabling you to like products, vendors and markets), please click on 'For Local Foodies' or scroll down to the Local Foodies section of the splash page and click 'Register as a Local Foodie'.
+
+If you have a Facebook account, then you can signup with Facebook. If you don't have a Facebook account or you don't want to signup with Facebook, then you can signup without Facebook by simply filling out the required registration fields.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47Fc1VlYzcySDNlV0k)
+
+If you wish to sign up as customer and you have already navigated away from the splash page, please click on 'Register' and select 'As a Foodie'. This will take you to the splash page.
+
+![](https://drive.google.com/uc?id=0B8fAcTjfL47FLTZMcUVmbXRMMGs)
+
 ###  Browse Products
-The main page of website shows all products that are currently being sold by local farmers and foodmakers.       
-The web browser may ask your permission to share your location. By sharing your location, you can browse products ordered by proximity from your current location. If you don't want to share your location then select 'No'.
+The In Season Now page shows all products that are currently being sold by local farmers and foodmakers.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FR3l6WGFTd1J5Ulk)
 
 ###  Product Details
-Clicking on a product will show the product details. Click on the 'Close' button when you are done viewing the product details. You can also like a product. 
+Clicking on a product will show the product details. Click on the 'Close' button when you are done viewing the product details. You can also like a product and click any of its tags to be taken to a page displaying products with the same tag.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMF9MMEttSmx3N28)
 
 ###  Products Filtering
-Products can be filtered by category and tags. You can select one category and one or more tags to filter the products.
+beLocal also makes it easy to filter products by category or by a selection of tags using the checkboxes on the right side of the In Season Now page.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FbURZOFR5R3FHdkk)
 
 ###  Browse Farmers and Foodmakers
-To browse farmers and foodmakers, click on 'Farmers and Foodmakers'. 
+To browse farmers and foodmakers, click on 'Farmers & Foodmakers'. 
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FQU44Wm9nVUdfd0U)
 
-Hover over a farmer or foodmaker to identify their locations on the map.
-To view details of a product of a farmer or foodmaker, click on the image of the product.
+Hover over a farmer or foodmaker to view their selling locations locations on the map. Each farmer card will also contain a snapshot of the products that farmer is currently selling. To view details on a specific product, click that product's image.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FbTdjanRXc3RpQnc)
 
-To know more about a farmer or foodmaker, click on their name or image. This will show a farmer's or foodmaker's profile and detailed information about their selling locations and products. You can also like a farmer or foodmaker.
+To learn more about a farmer or foodmaker, click on their name or image. This will show a farmer's or foodmaker's profile and detailed information about their selling locations and products. You can also like a farmer or foodmaker.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMEF4SXBENkJPbDA)
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FN3phbmF0bDdWQnc)
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FR3k5ZXFacmQ4Tm8)
 
 ###  Browse Local Markets
-To browse local markets, click on 'Local Markets'. This will show local markets and their locations on the map. Hover over a market card to find their location on the map (shown as jumping pin). 
+To browse local markets, click on 'Local Markets'. This will show local markets and their locations on the map. Hover over a market card to find their location on the map (shown as bouncing pin). 
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FTGRhY0pkWXoyZ2c)
 
@@ -163,13 +173,3 @@ To view market details, click on the image of the market. You can also like a ma
 The search bar at the top can be used to search products, vendors or markets.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWUNQeUxLM1BNNUU)
-
-###  Signup and Sign-in
-If you wish to signup as customer, please click on 'Register' and select 'As a Foodie'. This will take you to the Signup page.      
-
-![](https://drive.google.com/uc?id=0B8fAcTjfL47Fc1VlYzcySDNlV0k)
-
-If you have a Facebook account, then you can signup with Facebook. Signing up with Facebook will ease your life as you don't have to remember one more login username and password, and it will reduce our load as we don't have to save and maintain your account login details.        
-If you don't have a Facebook account or you are don't want to signup with Facebook then you can signup without Facebook by filling the signup form.
-
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FLTZMcUVmbXRMMGs)
