@@ -1,6 +1,6 @@
 #List of APIs/Third Party Libraries
 
-The following is a list of the main APIs/Third Party Libraries used by beLocal.
+The following is a list of the main Third Party Libraries/APIs used by beLocal.
 
 ##Client Side
 
