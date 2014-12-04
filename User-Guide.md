@@ -10,7 +10,7 @@ BeLocal caters to two types of users:
 
 Vendors are the local foodmakers and farmers who want to connect with consumers at local markets. Foodies are the consumers who want to explore local produce, food, and markets. Throughout this guide, we will use the terms Vendors and Foodies to distinguish between the types of users mentioned above.
 
-## Guide for Farmers and Foodmakers <a id="farmers"></a>
+## Guide for Farmers and Foodmakers <a name="farmers"></a>
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FWXBzTHIya0Vwa3M)
 
@@ -114,7 +114,7 @@ To post on Facebook and Twitter, click on 'Post on Social Media'. Currently, beL
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FYmdtSzBqZlpmaXc)
 
-## Guide for Foodies <a id="foodies"></a>
+## Guide for Foodies <a name="foodies"></a>
 A **foodie** is any person who is interested in locally produced items, local farmers and foodmakers, or local markets.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FMUN3dHo0V1owMXc)
