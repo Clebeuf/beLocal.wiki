@@ -39,7 +39,12 @@ When you sign in as a Vendor for the first time, you get prompted to go through 
 
 #### Create a New Location
 
-You can use this option to display which market locations you will be selling at. For example, let us assume that you will be selling at the Victoria Public Market and you want to display this information on beLocal. Go through the following steps:
+You can use this option to display which locations (existing markets or your own custom locations) you will be selling at. 
+
+
+##### Join an Existing Market
+
+Let us walk through an example for this. Let us assume that you will be selling at the Victoria Public Market and you want to display this information on beLocal. You can through the following steps:
 
 1. Click on **Create New Location** under **Market Locations** section. You will be presented with "Add New Location Dialog".
 
@@ -53,9 +58,17 @@ You can use this option to display which market locations you will be selling at
 
 Once you have gone through this process, Foodies will be able to see the Victoria Public Market location and its details under your profile. In addition, they will be able to see that you are one of the Vendors selling at the Victoria Public Market when they view the market info.
 
+##### Create a Custom Location
+
+You can use the **Create Location** form to create **Custom Locations**. These are locations that are not part of the existing markets on beLocal. When you create a custom location, you can specify where and when you will be selling at that location. This can be either a one time event, or a recurring event. For example, you might sell out of your farm every Thursday and Friday. For this, you can set up a custom location with recurring times.
+
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_ekNCOTJ5VVNjNEU)
+
+Once you have created a custom location, Foodies will be able to see that location and its details under your Vendor profile.
+
 #### Leaving a Location
 
-You can leave a location by clicking the thrash icon in the top right corner of the location card.
+You can leave a location by clicking the thrash icon in the top right corner of the location card. Once you do this, the location won't appear under your Vendor profile anymore.
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_UVZ5LVR4dzJuYkU)
 
