@@ -20,6 +20,8 @@ This section of the wiki outlines the major features implemented for foodies in 
 
 7. **Market Details Page** - The Market Details page, in conjunction with the explore Markets tab, provide functionality that we believe will keep foodies coming back to beLocal even in the off season. Besides giving foodies and farmers the latest information on which markets are running currently, the Market Details page digitizes the local market experience, allowing users to quickly browse vendors and products who will be at markets before actually going. 
 
+8. **Categories and Tags** - In order to make the browsing of the latest in season products even easier, we implemented the ability to filter products (as well as product search results) by category and tags (both of which are currently defined by the beLocal team to ensure a high level of quality). Farmers are able to select one category and as many tags as they want for each of their products. Then, foodies are able to quickly select from various filtering options on the In Season tab to browse only products they are interested in.
+
 ##  Farmer Features
 
 This section of the wiki outlines the major features implemented for farmers and foodmakers in beLocal. A brief description of each has been included. Please note that features that apply to both foodies and farmers have already been listed in the foodie section above.
