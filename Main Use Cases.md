@@ -19,8 +19,9 @@
 
 ### Use Case 3: Liking
 
+##Use Cases for Farmers & Foodmakers (Vendors)
 1. Vendor to click register/login
-2. Vendor logs in with facebook
+2. Vendor logs in with facebook or with their email
 4. Vendor adds location
 5. Vendor add an item
    * Add image placeholder
