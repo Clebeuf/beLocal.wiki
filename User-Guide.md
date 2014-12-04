@@ -18,51 +18,51 @@ Once you click on **Register as a Farmer or Foodmaker**, you will be directed to
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FUmdBa3FKdWZMTzA)
    
-Sign up form lets you sign up quickly and easily with your Facebook account. Simply click **Signup with Facebook** to sign up with your Facebook account. If you don't have a Facebook account or prefer not to sign up using your Facebook account, you can simply fill out the sign up form and click **Signup as a Farmer**.
+The sign up form lets you sign up quickly and easily with your Facebook account. Simply click **Signup with Facebook** to sign up with your Facebook account. If you don't have a Facebook account or prefer not to sign up using your Facebook account, you can simply fill out the sign up form and click **Signup as a Farmer**.
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_elo4VFpQRXJFVlk)
 
 ###Sign In
-Once you have an account created with beLocal, you can sign in anytime by clicking on **Login** button in the top right corner of the site. If you originally signed up using your Facebook account, click **Login with Facebook** to sign in. Otherwise, enter your username and password to sign in with the account you created with beLocal.
+Once you have an account created with beLocal, you can sign in anytime by clicking on the **Login** button in the top right corner of the site. If you originally signed up using your Facebook account, click **Login with Facebook** to sign in. Otherwise, enter your username and password to sign in with the account you created with beLocal.
 
 ### Vendor Profile Page
 
-Vendor Profile page lets you create or modify your inventory, locations, schedules, contact information. It also lets you post to your social media accounts.
+The Vendor Profile page lets you create or modify your inventory, locations, schedules, contact information. It also lets you post to your social media accounts.
 
 When you sign in as a Vendor, you get redirected to the **Vendor Profile** page. You can also access this page by clicking **My Account** in the top right corner and selecting **My Profile**.
 
 #### Vendor Tutorial
 
-When you sign in as a Vendor for the first time, you get prompted to go through a tutorial which takes you through the basic features of the Vendor Profile Page. You may access the tutorial any time by clicking **My Account** and then selecting **Vendor Tutorial**. 
+When you sign in as a Vendor for the first time, you will be prompted to go through a tutorial which takes you through the basic features of the Vendor Profile Page. You may access the tutorial any time by clicking **My Account** and then selecting **Vendor Tutorial**. 
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_MTFkTXk5NXJLN00)
 
 #### Selling Locations
 
-This section lists all the locations that you currently sell. These locations might be existing markets, or your own custom locations. The Foodies that visit your profile can see these locations so that they can easily find you.
+This section lists all the locations that you currently sell at. These locations might be existing markets, or your own custom locations. The Foodies that visit your profile can see these locations so that they can easily find you.
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_d3JGNkgwcWh5c0E)
 
 #### Creating a New Location
 
-You can use this option to display which locations (existing markets or your own custom locations) you will be selling at. 
+You can use this option to create new locations (or to join existing market locations) that you will be selling at. 
 
 
 ##### Join an Existing Market
 
-Let us walk through an example for this. Let us assume that you will be selling at the Victoria Public Market and you want to display this information on beLocal. You can through the following steps:
+Let us walk through an example for this. Let us assume that you will be selling at the Victoria Public Market and you want to display this information on beLocal. You can go through the following steps:
 
-1. Click on **Create New Location** under **Market Locations** section. You will be presented with "Add New Location Dialog".
+1. Click on the **Create New Location**. You will be presented with the "Add New Location Dialog".
 
 2. Click on **Join Existing Market** tab if not already selected.
 
-3. From the drop-down, select **Victoria Public Market**. This will show you all the details of the market including location and timings.
+3. From the drop-down of available markets, select **Victoria Public Market**. This will show you all the details of the market including location and timings. Note that only markets that are currently running will display in the drop down menu.
 
 4. Click **Join Market** to continue.
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_bXlsamdTSERCV1E)
 
-Once you have gone through this process, Foodies will be able to see the Victoria Public Market location and its details under your profile. In addition, they will be able to see that you are one of the Vendors selling at the Victoria Public Market when they view the market info.
+Once you have gone through this process, Foodies will be able to see the Victoria Public Market location and its details under your profile. In addition, they will be able to see that you are one of the Vendors selling at the Victoria Public Market when they view the market's information.
 
 ##### Create a Custom Location
 
@@ -74,7 +74,7 @@ Once you have created a custom location, Foodies will be able to see that locati
 
 #### Leaving a Location
 
-You can leave a location by clicking the thrash icon in the top right corner of the location card. Once you do this, the location won't appear under your Vendor profile anymore.
+You can leave a location by clicking the trash icon in the top right corner of the location card. Once you do this, the location won't appear on your Vendor profile anymore.
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_UVZ5LVR4dzJuYkU)
 
@@ -86,25 +86,25 @@ As a Vendor, you can list your products for Foodies to discover. You can view, e
 
 ##### Create/Edit an Item
 
-You can create an item by clicking **Create New Item** under inventory. This will pop up a dialog where you can upload the a photo for the item, its name and other details such as its categories and tags. Once you are done, click "Add Item" to add the item to your inventory.
+You can create an item by clicking **Create New Item** button. This will pop up a dialog where you can upload a photo for the item, its name and other details such as its categories and tags. Once you are done, click "Add Item" to add the item to your inventory.
 
-You can edit an existing item by clicking on the **Edit Icon** in top right corner of the item card right next to the Thrash Icon. This will bring up the Edit dialog which is very similar to the Create Item dialog. Click **Save Changes** once you are done.
+You can edit an existing item by clicking on the **Edit Icon** in top right corner of the item card right next to the Trash Icon. This will bring up the Edit dialog which is very similar to the Create Item dialog. Click **Save Changes** once you are done.
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_dTlNcHZLZV95WG8)
 
 ##### In Stock / Out of Stock
 
-Once you create an item, Foodies will be able to see it under your Profile, or search for it on the site. If you run out of stock and wouldn't like your item to be displayed any more, you can select **Out of Stock** on the item card. This will hide your item from your profile and searches. If you want to re-activate your item, simply select the **In Stock** option to immediately re-activate it.
+Once you create an item, Foodies will be able to see it under your Profile, or search for it on the site. If you run out of stock and wouldn't like your item to be displayed any more, you can select **Out of Stock** on the item card. This will hide the item from your profile and searches. If you want to re-activate your item, simply select the **In Stock** option to immediately re-activate it.
 
 #### Update Vendor Profile
-To update the profile, click on 'Edit Profile' button. Add a profile image and fill in the details. Then click on 'Save Changes'.
+To update your profile, click on 'Edit Profile' button. Here you will be able to update your contact information, as well as your website and Facebook profile URL (if you have one). Click on 'Save Changes' to update your profile.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FRVJTQjBTTF85Z2c)
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FcmRNb2Z4djdkUWc)
 
 ### Post to Social Media
-To post on Facebook and Twitter, click on 'Post on Social Media'. Sign-in to Facebook and Twitter to make a post.
+To post on Facebook and Twitter, click on 'Post on Social Media'. Currently, beLocal does not have permissions to post directly to your Facebook profile, so we recommend copying and pasting the status we automatically generate for you to your Facebook profile. 
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FYmdtSzBqZlpmaXc)
 
