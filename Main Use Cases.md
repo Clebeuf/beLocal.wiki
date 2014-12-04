@@ -17,7 +17,7 @@
 
 ###Use Case 2: Signing up For an Account & Liking
 1. Foodie finds out about beLocal & navigates to http://belocalvictoria.me
-2. Foodie arrives on the splash page and click the "For Foodies" button
+2. Foodie arrives on the splash page and clicks the "For Foodies" button
 3. Foodie is redirected to the information about signing up as a Foodie
 4. Foodie clicks on "register as a foodie", and registers using either Facebook or their email
 5. Foodie is redirected to the "In Season" tab on the main page
@@ -35,11 +35,17 @@
 
 
 ##Use Case for Farmers & Foodmaker
-1. Farmer 1. to click register/login
-2. Farmer logs in with facebook or with their email
-4. Farmer adds location
+1. Farmer hears about beLocal and navigates to http://belocalvictoria.ca
+2. Farmer arrives on the splash page and clicks the "For Farmers & Foodmakers" button
+3. Farmer is redirected to the information about signing up as a Farmer or Foodmaker
+4. Farmer clicks on "Register as a Farmer or Foodmaker", and registers using either Facebook or their email
+5. Farmer is taken to their new profile page
+6. Farmer is taken through the welcome tutorial
+4. Farmer clicks on "Edit Profile" & uploads a new image, address, and contact information
+5. Farmer click on add new location
+   * Add new one time, recurring, market location
 5. Farmer add an item
-   * Add image placeholder
+   * Add image picture
    * Add name
    * Add description
    * Vendor updates 
