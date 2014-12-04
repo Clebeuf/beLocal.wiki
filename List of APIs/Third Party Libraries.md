@@ -17,7 +17,7 @@ The following libraries are used by the client side of beLocal
 
 ##Server Side
 
-The following libraries are used by the client side of beLocal
+The following libraries are used by the server side of beLocal
 
 * **django-secretballot** - A library that allows for liking of Models in Django
 * **django-cors-headers** - A cross-origin-request library for Django
