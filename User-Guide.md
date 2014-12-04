@@ -37,7 +37,13 @@ When you sign in as a Vendor for the first time, you get prompted to go through 
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_MTFkTXk5NXJLN00)
 
-#### Create a New Location
+#### Selling Locations
+
+This section lists all the locations that you currently sell. These locations might be existing markets, or your own custom locations. The Foodies that visit your profile can see these locations so that they can easily find you.
+
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_d3JGNkgwcWh5c0E)
+
+#### Creating a New Location
 
 You can use this option to display which locations (existing markets or your own custom locations) you will be selling at. 
 
@@ -72,10 +78,23 @@ You can leave a location by clicking the thrash icon in the top right corner of 
 
 ![](https://drive.google.com/uc?id=0B-jgUmZjdef_UVZ5LVR4dzJuYkU)
 
-![](https://drive.google.com/uc?id=0B-jgUmZjdef_MTFkTXk5NXJLN00)
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FMEpJcVc0YXpzanc)
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FWWdFaW5Kc1hIT3c)
+#### Inventory
+
+As a Vendor, you can list your products for Foodies to discover. You can view, edit, or add new products on your Vendor Profile page under the Inventory section.
+
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FOXRsZjhUZVRxTVU)
+
+##### Create/Edit an Item
+
+You can create an item by clicking **Create New Item** under inventory. This will pop up a dialog where you can upload the a photo for the item, its name and other details such as its categories and tags. Once you are done, click "Add Item" to add the item to your inventory.
+
+You can edit an existing item by clicking on the **Edit Icon** in top right corner of the item card right next to the Thrash Icon. This will bring up the Edit dialog which is very similar to the Create Item dialog. Click **Save Changes** once you are done.
+
+![](https://drive.google.com/uc?id=0B-jgUmZjdef_dTlNcHZLZV95WG8)
+
+##### In Stock / Out of Stock
+
+Once you create an item, Foodies will be able to see it under your Profile, or search for it on the site. If you run out of stock and wouldn't like your item to be displayed any more, you can select **Out of Stock** on the item card. This will hide your item from your profile and searches. If you want to re-activate your item, simply select the **In Stock** option to immediately re-activate it.
 
 #### Update Vendor Profile
 To update the profile, click on 'Edit Profile' button. Add a profile image and fill in the details. Then click on 'Save Changes'.
@@ -88,30 +107,6 @@ To update the profile, click on 'Edit Profile' button. Add a profile image and f
 To post on Facebook and Twitter, click on 'Post on Social Media'. Sign-in to Facebook and Twitter to make a post.
 
 ![](https://drive.google.com/uc?id=0B8fAcTjfL47FYmdtSzBqZlpmaXc)
-
-### Selling Locations
-To add selling locations, click on 'Add New Location'. You can join Markets or you can add a custom locations.
-
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FSWlNdzJQamV5bkk)
-
-You can make custom locations as recurring events by selecting 'Recurring Events'. 
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FaTF1X1ZuaEt6RkU)
-
-Use the 'Edit' button to edit existing locations. 
-
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FR05FOGlrckJiYXc)
-
-Use the 'Bin' button to delete locations. If you accidentally delete a location, Click on 'Undo' to retrieve the deleted location.
-
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FcFdIaGRCM3lmaWM)
-
-### Products
-Click on 'Add New Item' to add products in your inventory. Upload the product image and fill in product details. You can select multiple tags for the product. Click on 'Add Item' when you are done.
-
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FdFJsR1ZXbnJWb2c)
-
-You can set products 'In Stock' or 'Out of Stock' by clicking on the radio button. Products can be edited or removed by clicking on the 'Edit' or 'Bin' button respectively.
-![](https://drive.google.com/uc?id=0B8fAcTjfL47FUTYydTVxeEJqRGc)
 
 ## Guide for Customers
 A customer is any person who is interested in local produces, local farmers and foodmakers or local markets.
