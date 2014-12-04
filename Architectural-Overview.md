@@ -34,3 +34,5 @@ The following diagram represents the current configuration of the modules instal
 The following is the Entity-Relation Diagram for beLocal.
 
 ![beLocal ER Diagram](http://drive.google.com/uc?id=0B5qWf9vc8yiRUnplbFhFbjFLX3c)
+
+All foodies registering on beLocal have a 
