@@ -152,5 +152,5 @@ A symptom of this is image scaling and cropping not working. Please try:
 
 (On Linux)  
 `pip uninstall Pillow` 
-`apt-get install libjpeg` 
+`apt-get install libjpeg-dev` 
 `pip install Pillow` 
