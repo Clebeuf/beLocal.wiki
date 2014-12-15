@@ -41,6 +41,10 @@ https://pip.pypa.io/en/latest/installing.html#install-pip
 python ./get-pip.py    
 
 ###3.2 Django 
+
+*NOTE*
+Currently Django REST 3.0 is not supported so do `pip install djangorestframework==2.4` instead
+
 **For Mac:**   
 `pip install Django    `    
 `pip install djangorestframework    `    
@@ -154,3 +158,7 @@ A symptom of this is image scaling and cropping not working. Please try:
 `pip uninstall Pillow` 
 `apt-get install libjpeg-dev` 
 `pip install Pillow` 
+
+###9.2 Problems with Allow_Add_Remove   
+`pip uninstall djangorestframework`   
+`pip install djangorestframework==2.4`
