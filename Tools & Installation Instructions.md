@@ -62,7 +62,7 @@ Currently Django REST 3.0 is not supported so do `pip install djangorestframewor
 `pip install django-softdelete    `    
 `pip install geopy    `    
 `pip install Pillow    ` 
-`pip install pilkit    `
+`pip install pilkit    ` 
 
 **Windows: **    
 python -m pip install Django    
