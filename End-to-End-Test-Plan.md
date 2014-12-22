@@ -57,6 +57,9 @@ _Before logging out in the above process, some products with different categorie
     14. Test that clicking vendor name on map goes to vendor details page
     15. Test that clicking market name on market card goes to market details page
     16. Test that clicking market name on map goes to market details page
+    17. Test liking of vendors on vendor details page
+    18. Test liking of markets on market details page
+    19. Test liking of markets on market cards
 
 There are honestly so many more things we could test, but I think this is a pretty decent list to start with. Other things that I haven't listed, but are coming to mind include the following:
 1. Test for empty strings (i.e. "No markets to display!") displaying
