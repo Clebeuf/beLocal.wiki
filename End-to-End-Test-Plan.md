@@ -1,5 +1,5 @@
 # Test Plan
-The following outlines the end to end test plan for beLocal. It's important to note that these tests are only to do with UI/UX type scenarios (in other words, they do not include unit testing!) Please feel free to ping me on Slack if you feel any test cases are missing and I'll try to add them ASAP!
+The following page outlines the end to end test plan for beLocal. It's important to note that these tests are only to do with UI/UX type scenarios (in other words, they do not include unit testing!) Please feel free to ping me on Slack if you feel any test cases are missing and I'll try to add them ASAP!
 
 1. Vendor Setup
     1. Register as a vendor with Facebook
