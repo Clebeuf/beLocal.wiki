@@ -62,6 +62,7 @@ _Before logging out in the above process, some products with different categorie
     19. Test liking of markets on market cards
 
 There are honestly so many more things we could test, but I think this is a pretty decent list to start with. Other things that I haven't listed, but are coming to mind include the following:
-1. Test for empty strings (i.e. "No markets to display!") displaying
-2. Test for maps displaying depending on ng-show/hide logic
-3. Test back button behaviour through various workflows
+
+1. Test for empty strings (i.e. "No markets to display!") displaying 
+2. Test for maps displaying depending on ng-show/hide logic 
+3. Test back button behaviour through various workflows 
