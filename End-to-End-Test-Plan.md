@@ -1,6 +1,19 @@
 # End to End Test Plan
 The following page outlines the end to end test plan for beLocal. It's important to note that these tests are only to do with UI/UX type scenarios (in other words, they do not include unit testing!) Please feel free to ping me on Slack if you feel any test cases are missing and I'll try to add them ASAP!
 
+## Installation and Execution
+
+To run the current end to end test suite, please complete the following steps:
+
+1. `npm install -g protractor`
+2. `webdriver-manager update` 
+3. `webdriver-manager start` 
+4. Navigate to the `/client/test/protractor` folder and run `bash protractor.sh
+
+**NOTE: This will wipe your database and create new foodies, farmers and superusers that will be used for testing purposes!**
+
+## Test Plan
+
 1. Vendor Setup
     1. Register as a vendor with Facebook
     2. Register as a vendor without Facebook
