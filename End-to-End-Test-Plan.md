@@ -8,7 +8,7 @@ To run the current end to end test suite, please complete the following steps:
 1. `npm install -g protractor`
 2. `webdriver-manager update` 
 3. `webdriver-manager start` 
-4. Navigate to the `/client/test/protractor` folder and run `bash protractor.sh
+4. Navigate to the `/client/test/protractor` folder and run `bash protractor.sh`
 
 **NOTE: This will wipe your database and create new foodies, farmers and superusers that will be used for testing purposes!**
 
