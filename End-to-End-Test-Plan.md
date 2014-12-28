@@ -19,9 +19,15 @@ To run the current end to end test suite, please complete the following steps:
     2. Register as a vendor without Facebook
     3. Check to make sure that clicking the Get Started button redirects to home page
     4. Check to make sure the Register as a Farmer drop down button redirects back to the welcome screen
+    5. Check that attempting to register with the same Facebook account pops an error message
+    6. Check that attempting to register with the same username causes an error message to be displayed
+    7. Check that attempting to register with the same email causes an error message to be displayed
 2. Foodie Setup
     1. Register as a foodie with Facebook
     2. Register as a foodie without Facebook
+    3. Check that attempting to register with the same Facebook account pops an error message
+    4. Check that attempting to register with the same username causes an error message to be displayed
+    5. Check that attempting to register with the same email causes an error message to be displayed
 3. Superuser Setup
     1. Register as a superuser without Facebook (the sign up method doesn't really matter here)
 4. Superuser Tests
