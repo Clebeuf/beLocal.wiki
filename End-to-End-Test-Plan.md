@@ -10,6 +10,8 @@ To run the current end to end test suite, please complete the following steps:
 3. `webdriver-manager start` 
 4. Navigate to the `/client/test/protractor` folder and run `bash protractor.sh`
 
+If you only wish to run certain segments of the test cases, feel free to run these manually using the commands found in `protractor.sh`. (For example, to run just farmer tests, use the command `protractor facebook-farmer-tests`)
+
 **NOTE: This will wipe your database and create new foodies, farmers and superusers that will be used for testing purposes!**
 
 ## Test Plan
