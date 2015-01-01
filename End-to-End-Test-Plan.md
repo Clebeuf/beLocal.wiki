@@ -14,6 +14,10 @@ If you only wish to run certain segments of the test cases, feel free to run the
 
 **NOTE: This will wipe your database and create new foodies, farmers and superusers that will be used for testing purposes!**
 
+For a successful test case run, your output should look something like this:
+![Successful Test Case Run](https://drive.google.com/uc?id=0B5qWf9vc8yiRQnRwNGZhVHNxTHM)
+Note the green lines that show each test case has completed successfully. There should be no red blocks of text anywhere in the output of the test cases. If there is, that means one of your tests failed!
+
 ## Test Plan
 
 1. Vendor Setup
