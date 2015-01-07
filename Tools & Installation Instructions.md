@@ -54,7 +54,7 @@ Currently Django REST 3.0 is not supported so do `pip install djangorestframewor
 `pip install django-debug_toolbar    `    
 `pip install python-social-auth  `
 `pip install git+https://github.com/cpbotha/django-undelete.git  `    
-`sudo pip install simplejson  `
+`sudo pip install simplejson  `   
 `pip install django-taggit    `    
 `pip install django-secretballot    `    
 `pip install celery    `    
@@ -63,6 +63,7 @@ Currently Django REST 3.0 is not supported so do `pip install djangorestframewor
 `pip install geopy    `    
 `pip install pilkit   `    
 `pip install Pillow    ` 
+`pip install elasticsearch    `
 
 **Windows: **    
 python -m pip install Django    
