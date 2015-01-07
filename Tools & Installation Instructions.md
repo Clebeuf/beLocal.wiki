@@ -62,7 +62,7 @@ Currently Django REST 3.0 is not supported so do `pip install djangorestframewor
 `pip install django-softdelete    `    
 `pip install geopy    `    
 `pip install pilkit   `    
-`pip install Pillow    ` 
+`pip install Pillow    `    
 `pip install elasticsearch    `
 
 **Windows: **    
@@ -80,7 +80,9 @@ python -m pip install celery
 python -m pip install django-celery    
 python -m pip install django-softdelete    
 python -m pip install geopy    
+python -m pip install pilkit    
 python -m pip install Pillow    
+python -m pip install elasticsearch  
 
 ##4.0 MySql   
 http://dev.mysql.com/downloads/mysql/   
