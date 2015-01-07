@@ -52,7 +52,7 @@ Currently Django REST 3.0 is not supported so do `pip install djangorestframewor
 `pip install django-filter    `    
 `pip install django-cors-headers    `    
 `pip install django-debug_toolbar    `    
-`pip install python-social-auth  `
+`pip install python-social-auth  `    
 `pip install git+https://github.com/cpbotha/django-undelete.git  `    
 `sudo pip install simplejson  `   
 `pip install django-taggit    `    
