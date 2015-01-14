@@ -6,7 +6,7 @@ Description: Return a list of all markets currently listed on beLocalVictoria.me
 
 Request Types: `GET`
 
-URL: [`/public/markets/`](https://belocalvictoria.me/api/public/markets/)
+URL: [`/api/public/markets/`](https://belocalvictoria.me/api/public/markets/)
 
 Response format:
 ```json{
