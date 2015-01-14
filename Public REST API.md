@@ -1,12 +1,12 @@
 # Public REST API
-beLocal utilizes a REST API to interface between the database server and the client. This page contains the REST endpoints available for public use. The live API is accessible from `https://belocalvictoria.me/<endpointURL>`. If you are interested in using any of our other endpoints, please contact us at belocalvictoria@gmail.com
+beLocal utilizes a REST API to interface between the database server and the client. This page contains the REST endpoints available for public use. The live API is accessible from `https://belocalvictoria.me/api/<endpointURL>`. If you are interested in using any of our other endpoints, please contact us at belocalvictoria@gmail.com
 
 ## List Markets
 Description: Return a list of all markets currently listed on beLocalVictoria.me
 
 Request Types: `GET`
 
-URL: [`/public/markets/`](https://belocalvictoria.me/public/markets/)
+URL: [`/public/markets/`](https://belocalvictoria.me/api/public/markets/)
 
 Response format:
 ```json{
@@ -34,7 +34,7 @@ Response format:
    "is_liked":null,
    "photo":{  
       "id":53,
-      "image_url":"http://belocalvictoria.me:80/static/media/markets/VPMI_G1eileY.jpg"
+      "image_url":"https://belocalvictoria.me/static/media/markets/VPMI_G1eileY.jpg"
    },
    "webpage":"http://victoriapublicmarket.com/"
 }
