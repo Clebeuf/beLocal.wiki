@@ -93,7 +93,7 @@ http://sourceforge.net/projects/mysql-python/
 export PATH=$PATH:/usr/local/mysql/bin/   
 sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclient.18.dylib   
 `pip install mysql-python`    
-
+    
 **Windows: **     
 I had to rename a folder from mysqldb to MySQLdb for the server to work   
 
@@ -166,3 +166,8 @@ A symptom of this is image scaling and cropping not working. Please try:
 ###9.2 Problems with Allow_Add_Remove   
 `pip uninstall djangorestframework`   
 `pip install djangorestframework==2.4`
+
+###9.3 MySQL deadlock errors
+If MySQL is throwing deadlock errors while running celeryd, then set isolation level to READ-COMMITTED. Add following lines to /etc/mysql/my.cnf:  
+`[mysqld]`   
+`transaction-isolation = READ-COMMITTED `   
