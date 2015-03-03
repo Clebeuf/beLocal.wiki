@@ -150,6 +150,7 @@ Creating View “Client”
 `yo angluar:controller client`
 
 ##9.0 In case of Issues
+
 ###9.1 If you lack JPEG decoder  
 A symptom of this is image scaling and cropping not working. Please try:
 
@@ -160,8 +161,10 @@ A symptom of this is image scaling and cropping not working. Please try:
 
 (On Linux)  
 `pip uninstall Pillow` 
-`apt-get install libjpeg-dev` 
+`apt-get install libjpeg-dev` pip install git+https://github.com/cpbotha/django-undelete.git
 `pip install Pillow` 
+
+In some versions of Linux you need to install `python-dev` in order to install Pillow
 
 ###9.2 Problems with Allow_Add_Remove   
 `pip uninstall djangorestframework`   
