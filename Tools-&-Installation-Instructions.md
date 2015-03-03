@@ -161,7 +161,7 @@ A symptom of this is image scaling and cropping not working. Please try:
 
 (On Linux)  
 `pip uninstall Pillow` 
-`apt-get install libjpeg-dev` pip install git+https://github.com/cpbotha/django-undelete.git
+`apt-get install libjpeg-dev` 
 `pip install Pillow` 
 
 In some versions of Linux you need to install `python-dev` in order to install Pillow
